@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dynamic Student List</title>
+  <script async src="script.js"></script>
+  <style> 
+    body { 
+      font-family: Arial, sans-serif;
+      max-width: 500px;
+      margin: 40px auto;
+      padding: 20px;
+    } 
+    input{ 
+        background-color: cadetblue;
+        color: antiquewhite;
+      padding: 10px;
+      margin: 5px 0;
+      
+    }
+    button{
+        padding: 10px;
+        display: flex;
+        align-items: center;
+        gap: 0.75rem;
+        background-color: #2563eb;
+        color: antiquewhite;
+        overflow: hidden;
+        border-radius: 999px ;
+        transition: width ,45s cubic-bezier(22, 1, 36, 1), 
+        background 3s ease, 
+        box-shadow, 3s ease ;
+        margin: 5px 0;
+    }
+    button:hover{
+        /* width: 160px; */
+        background: rgba(255, 255, 255, 0.12);
+        box-shadow: 0 0 28px rgba(0, 229, 255, 0.22);
+        transition: 3s  ;
+    }
+    li {
+      margin: 10px 0;
+    }
+    .student {
+      color: #2563eb;
+    }
+    .remove-btn {
+      margin-left: 12px;
+      cursor: pointer;
+    }
+    #studentName:hover{
+      transition: 2s;
+      background-color: aliceblue;
+      color: black;
+      /* transform: rotate(360deg); */
+      /* transform: rotate3d(10px); */
+      border-radius: 15px;
+
+    }
+    h1{
+      border: 2px solid rgb(45, 17, 171);
+      border-radius: 10px;
+      background-color: cadetblue;
+      color: black;
+    }
+    h1:hover{
+      background-color: black;
+      color: white;
+    }
+  </style>
+</head>
+<body>
+  <h1>Registration List</h1>
+  <input id="studentName" placeholder="Enter Task">
+  <button id="addStudent">Add Task</button>
+  <ul id="studentList"></ul>
+
+  
+  
+</body>
+</html>
